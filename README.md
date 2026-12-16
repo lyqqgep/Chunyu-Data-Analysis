@@ -14,7 +14,7 @@
 - 数据解析：Python
 - 数据处理：Pandas、NumPy
 - 数据存储与整理：Excel
-- 统计分析：Python统计分析工具
+- 统计分析：Python（统计分析与计量建模）
 
 ## 三、主要工作内容
 
